@@ -1,5 +1,5 @@
 # Manifiesto Reactivo
-El Manifiesto Reactivo es un documento que fue publicado en septiembre de 2014, establece los principios fundamentales de los sistemas reactivos en respuesta a los requerimientos de las aplicaciones han cambiado drásticamente en los últimos años y para ello se necesita un enfoque coherente para la arquitectura de sistemas. Los sistemas reactivos se describen como más robustos, flexibles y mejor posicionados para cumplir con las demandas modernas.
+El Manifiesto Reactivo es un documento que fue publicado en septiembre de 2014, establece los principios fundamentales de los sistemas reactivos en respuesta a que los requerimientos de las aplicaciones han cambiado drásticamente en los últimos años y para ello se necesita un enfoque coherente para la arquitectura de sistemas. Los sistemas reactivos se describen como más robustos, flexibles y mejor posicionados para cumplir con las demandas modernas.
 El Manifiesto Reactivo establece que los sistemas reactivos deben ser:
 
 ## Responsivos
