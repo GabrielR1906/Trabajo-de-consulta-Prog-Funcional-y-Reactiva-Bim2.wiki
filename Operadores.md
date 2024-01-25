@@ -1,0 +1,2 @@
+# Operadores
+La programación reactiva es un paradigma de programación que se centra en el manejo de flujos de datos y la propagación de cambios. Este enfoque permite que las aplicaciones respondan de manera más eficiente y robusta a los cambios en los datos
